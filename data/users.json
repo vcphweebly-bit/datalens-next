@@ -1,0 +1,63 @@
+[
+  {
+    "id": "usr_admin_001",
+    "name": "Samanvaya Sethi",
+    "email": "admin@datalens.local",
+    "passwordHash": "8301ab44fab0268d5953b657a36df419:ea36fc49b990cff04ce24f9d41b93e204c3ba2735fdce6c6d3584526a66be99daee954991d783f29a61fddb1ee552e2934d69c8c0354c09414fb0aa8541b2b49",
+    "role": "Admin",
+    "organization": "WHITESPACE Co.",
+    "avatar": "SV",
+    "createdAt": "2026-03-20T10:30:00.000Z",
+    "active": true
+  },
+  {
+    "id": "usr_teacher_002",
+    "name": "Aisha Thomas",
+    "email": "teacher@datalens.local",
+    "passwordHash": "06cfe1224225ee774c1f5b642e2e1ac3:24f98cdb3494d147ade2ffb8a220c4164c068e6c15a90cb4194977825179c7dd74a7556cd793df227602d8213261d7bc01a8ecfd880ea2433a571a1b854e5969",
+    "role": "Teacher",
+    "organization": "WHITESPACE Co.",
+    "avatar": "AT",
+    "createdAt": "2026-03-20T10:31:00.000Z",
+    "active": false,
+    "className": null,
+    "section": null
+  },
+  {
+    "id": "usr_analyst_003",
+    "name": "Rohan Mehta",
+    "email": "analyst@datalens.local",
+    "passwordHash": "572dd76393055a2c0c75c0a233b72293:51dd7b97ce7028a3b93886025da957e5d9055c696a52843720ddd6524e7a5dc852c08ef1ad43000aaa4e35d95f1e61e07c5e1131b299146545b4ff582e3f55ca",
+    "role": "Analyst",
+    "organization": "WHITESPACE Co.",
+    "avatar": "RM",
+    "createdAt": "2026-03-20T10:32:00.000Z",
+    "active": false,
+    "className": null,
+    "section": null
+  },
+  {
+    "id": "usr_1774009394158",
+    "name": "Cipher Veil",
+    "email": "vcphweebly@gmail.com",
+    "passwordHash": "20a48a92b8c301a0dbfed2d1998ff77d:e8dafb9cb86ec4dda19026303f3695e66e1a35e0eee70c6e447fd3c6de27990072d65fd1cf5a99c57773abcd4d04e6795addeb24f08aeaef78b46fde7b281b3e",
+    "role": "Teacher",
+    "organization": "WHITESPACE Co.",
+    "avatar": "CV",
+    "createdAt": "2026-03-20T12:23:14.192Z",
+    "active": false,
+    "className": null,
+    "section": null
+  },
+  {
+    "id": "usr_1774013213351",
+    "name": "saman",
+    "email": "xyz@gmail.com",
+    "passwordHash": "e9d46adaaaf05366eeb36a5c297a8bce:de97907f8fc14fdd182da7babd0c7758b3a5566348f2e7343eed80a808c38aa9952a7c4390ee4abc333aaee41610fdb9d095fc30e60378b7c723bee6874a0935",
+    "role": "Teacher",
+    "organization": "WHITESPACE Co.",
+    "avatar": "S",
+    "createdAt": "2026-03-20T13:26:53.385Z",
+    "active": false
+  }
+]
