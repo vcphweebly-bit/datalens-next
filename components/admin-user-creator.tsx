@@ -8,7 +8,7 @@ export function AdminUserCreator() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
-  const [organization, setOrganization] = useState("WHITESPACE Co.");
+  const [organization, setOrganization] = useState("codewright.space");
   const [avatar, setAvatar] = useState("");
   const [className, setClassName] = useState("");
   const [section, setSection] = useState("");
@@ -41,7 +41,7 @@ export function AdminUserCreator() {
       setName("");
       setEmail("");
       setPassword("");
-      setOrganization("WHITESPACE Co.");
+      setOrganization("codewright.space");
       setAvatar("");
       setClassName("");
       setSection("");

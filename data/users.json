@@ -59,5 +59,18 @@
     "avatar": "S",
     "createdAt": "2026-03-20T13:26:53.385Z",
     "active": false
+  },
+  {
+    "id": "usr_1774250971652",
+    "name": "Ishan",
+    "email": "ishan@datalens.local",
+    "passwordHash": "93c0bdb60f8dd4b998c6705ca91e37ee:4617d4f9a3bc49e61e65159e36386e1ec1e919ba26c3142abf1ef50910861b685222f297c7d00888cbb51008c1cd61e36ff973cda8e5a29e60e90975d0f31213",
+    "role": "Teacher",
+    "organization": "Beaver Space",
+    "avatar": "ID",
+    "className": "Class 9",
+    "section": "A",
+    "createdAt": "2026-03-23T07:29:31.685Z",
+    "active": true
   }
 ]

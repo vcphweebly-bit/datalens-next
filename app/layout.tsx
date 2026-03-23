@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "DataLens — Academic Intelligence Cockpit",
-  description: "Premium Next.js frontend for dataset ingestion, analytics, rankings, risk detection, and export workflows.",
+  title: "DataLens — codewright.space",
+  description: "DataLens by codewright.space for dataset ingestion, analytics, rankings, risk detection, and export workflows.",
   icons: {
     icon: "/nodejs.png",
     shortcut: "/nodejs.png",

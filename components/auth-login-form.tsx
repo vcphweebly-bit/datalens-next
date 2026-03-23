@@ -60,7 +60,7 @@ export function AuthLoginForm() {
             value={email}
             onChange={(event) => setEmail(event.target.value)}
             className="w-full rounded-2xl border border-white/10 bg-black/25 px-4 py-3 text-white outline-none transition focus:border-cyan-300/50"
-            placeholder="you@datalens.local"
+            placeholder="you@codewright.space"
             autoComplete="username"
           />
         </div>

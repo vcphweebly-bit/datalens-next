@@ -4,7 +4,7 @@ import path from "node:path";
 import type { AppUser, StoredUserRecord, UserRole } from "@/lib/auth-config";
 
 const USERS_PATH = path.join(process.cwd(), "data", "users.json");
-export const ADMIN_SECRET_CODE = "WHITESPACE-DL-ADMIN-8241";
+export const ADMIN_SECRET_CODE = "DL-ADMIN-2026-7XQ9-KM42";
 export const PRIMARY_ADMIN_ID = "usr_admin_001";
 
 function sanitizeUser(user: StoredUserRecord): AppUser {
@@ -70,7 +70,7 @@ export async function createUser(input: { name: string; email: string; password:
     email: normalizedEmail,
     passwordHash: hashPassword(input.password),
     role: input.role,
-    organization: input.organization?.trim() || "WHITESPACE Co.",
+    organization: input.organization?.trim() || "codewright.space",
     avatar: input.avatar?.trim() || toAvatar(input.name),
     className: input.className?.trim() || undefined,
     section: input.section?.trim() || undefined,
@@ -102,7 +102,7 @@ export async function updateUser(input: { id: string; name: string; email: strin
     name: input.name.trim(),
     email: normalizedEmail,
     role: input.role,
-    organization: input.organization?.trim() || "WHITESPACE Co.",
+    organization: input.organization?.trim() || "codewright.space",
     avatar: input.avatar?.trim() || existing.avatar || toAvatar(input.name),
     className: input.className?.trim() || undefined,
     section: input.section?.trim() || undefined,

@@ -11,8 +11,8 @@ export default function LoginPage() {
           <div className="flex h-full min-h-[720px] flex-col justify-between gap-8 lg:min-h-[780px]">
             <div className="flex flex-1 items-center justify-center">
               <Image
-                src="/beaversp.png"
-                alt="The Beaver Space"
+                src="/codewright.png"
+                alt="codewright.space"
                 width={2200}
                 height={2200}
                 className="h-64 w-full object-contain sm:h-72 lg:h-[28rem]"
@@ -26,7 +26,7 @@ export default function LoginPage() {
                 <Copyright className="h-4 w-4" />
                 All rights reserved.
               </div>
-              <div className="mt-2">© 2026 The Beaver Space. All rights reserved.</div>
+              <div className="mt-2">© 2026 codewright.space. All rights reserved.</div>
             </div>
           </div>
         </section>
